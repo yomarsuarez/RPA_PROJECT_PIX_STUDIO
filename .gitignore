@@ -1,0 +1,19 @@
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivos temporales de PIX
+*.tmp
+*.log
+*.bak
+
+# Node modules (si existen)
+node_modules/
+
+# Archivos de configuración local (si tienes)
+config.local.json
+
+# Credenciales (IMPORTANTE - no subir tokens)
+*.secret
+credentials.json

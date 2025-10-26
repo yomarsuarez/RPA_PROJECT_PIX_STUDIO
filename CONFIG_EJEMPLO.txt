@@ -1,0 +1,75 @@
+===========================================
+CONFIGURACIÓN DE CREDENCIALES - RPA PIX
+===========================================
+
+Este proyecto requiere credenciales de Microsoft Graph API para 
+funcionar correctamente.
+
+Por razones de seguridad, las credenciales reales NO están incluidas 
+en este repositorio.
+
+---
+
+📋 CREDENCIALES NECESARIAS:
+
+1. MICROSOFT GRAPH API (OneDrive)
+   - Tenant ID: c9c6fbc3-d3ec-4c7f-8abe-f73a2ad5b7ab
+   - Client ID: 00e55c2e-a11c-4a6c-9a91-f56b95d31be2
+   - Client Secret: [CONFIGURAR CON TU PROPIO SECRETO]
+
+---
+
+🔧 CÓMO CONFIGURAR:
+
+1. Abrir Main.pix con PIX Studio
+
+2. Buscar las actividades de autenticación con Microsoft Graph API
+   (Actividades 26-30 aproximadamente)
+
+3. Actualizar el campo "client_secret" con tu Client Secret real
+
+4. Guardar el flujo
+
+---
+
+🔐 CÓMO OBTENER LAS CREDENCIALES:
+
+Si no tienes un Client Secret:
+
+1. Ir a: https://portal.azure.com
+
+2. Azure Active Directory → App registrations
+
+3. Buscar tu aplicación o crear una nueva
+
+4. Ir a "Certificates & secrets"
+
+5. Click en "New client secret"
+
+6. Copiar el valor (solo se muestra una vez)
+
+7. Configurar en Main.pix
+
+---
+
+✅ PERMISOS REQUERIDOS:
+
+La aplicación de Azure AD debe tener estos permisos:
+- Files.ReadWrite.All
+
+---
+
+⚠️ IMPORTANTE:
+
+- NUNCA compartas tu Client Secret públicamente
+- No subas archivos .pix con secretos reales a GitHub público
+- Regenera el secreto si fue expuesto accidentalmente
+
+---
+
+📧 CONTACTO:
+
+Para más información sobre la configuración:
+Email: yomaralveiro.suarez@gmail.com
+
+===========================================
