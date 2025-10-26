@@ -267,9 +267,13 @@ Duración: 5 minutos
 
 ---
 
-## 🔗 Enlace a formulario usado en Google Forms
+## 🔗 Enlaces Importantes
 
-https://docs.google.com/forms/d/e/1FAIpQLSdKafKWIgJ-OEKWsZ3L3DI4RYt40bhH58PMoN2T66YJZUxZAg/viewform
+- **Repositorio GitHub:** https://github.com/yomarsuarez/RPA_PROJECT_PIX_STUDIO
+- **Video demostrativo:** https://www.youtube.com/watch?v=AdfzOKsk8z0
+- **Formulario utilizado:** https://forms.gle/MRzL2cat9AW3NxRLA
+
+---
 
 ## 🚀 Mejoras Futuras
 
